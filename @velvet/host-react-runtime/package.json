@@ -1,0 +1,35 @@
+{
+  "name": "@velvet/host-react-runtime",
+  "version": "0.1.0",
+  "description": "React integration for Velvet plugin system",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@velvet/protocol": "file:../protocol",
+    "@velvet/host-web-runtime": "file:../host-web-runtime"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "react",
+    "plugin",
+    "sandbox",
+    "quickjs",
+    "velvet"
+  ],
+  "author": "AirframeLabs",
+  "license": "MIT"
+}

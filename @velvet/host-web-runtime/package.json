@@ -1,0 +1,21 @@
+{
+  "name": "@velvet/host-web-runtime",
+  "version": "0.0.1",
+  "description": "Web host runtime for Velvet QuickJS bridge",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch"
+  },
+  "dependencies": {
+    "@jitl/quickjs-ng-wasmfile-release-sync": "^0.31.0",
+    "@velvet/protocol": "file:../protocol",
+    "quickjs-emscripten": "^0.31.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  }
+}

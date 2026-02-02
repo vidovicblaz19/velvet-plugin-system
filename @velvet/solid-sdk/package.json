@@ -1,0 +1,39 @@
+{
+  "name": "@velvet/solid-sdk",
+  "version": "0.1.0",
+  "description": "SolidJS universal renderer with binary protocol for QuickJS sandboxing",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@velvet/protocol": "file:../protocol"
+  },
+  "peerDependencies": {
+    "solid-js": "^1.8.0"
+  },
+  "devDependencies": {
+    "solid-js": "^1.8.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "solidjs",
+    "quickjs",
+    "sandbox",
+    "binary-protocol",
+    "renderer",
+    "velvet"
+  ],
+  "author": "AirframeLabs",
+  "license": "MIT",
+  "dependencies": {
+    "@velvet/protocol": "file:../protocol"
+  }
+}
